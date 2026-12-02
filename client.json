@@ -1,0 +1,57 @@
+{
+  "name": "Angela Llanan",
+  "contactName": "Angela Llanan",
+  "role": "One Tap. Instant Connect.",
+  "bio": "Matthew 21:22",
+  "avatar": "./images/AngelaLlanan_Profile.jpg",
+  "phone": "+639991798947",
+  "phone2": "",
+  "email": "",
+  "branding": {
+    "tagline": "Tap to Connect",
+    "accent": "#D4D4D8",
+    "initials": "AL",
+    "verified": false
+  },
+  "quickActions": ["instagram", "facebook", "tiktok", "call", "sms", "share"],
+  "links": [
+    {
+      "label": "Instagram",
+      "subtitle": "@llananangela",
+      "href": "https://www.instagram.com/llananangela/",
+      "icon": "instagram"
+    },
+    {
+      "label": "Facebook / Messenger",
+      "subtitle": "Angela Quintos",
+      "href": "https://www.facebook.com/share/1FG7YaE9YD/?mibextid=wwXIfr",
+      "icon": "facebook"
+    },
+    {
+      "label": "TikTok",
+      "subtitle": "Angela llanan · @harley.quinn181",
+      "href": "https://www.tiktok.com/@harley.quinn181?_r=1&_t=ZS-9BssnEJYbiu",
+      "icon": "tiktok"
+    },
+    {
+      "label": "X (Twitter)",
+      "subtitle": "@Angelallanan",
+      "href": "https://x.com/Angelallanan",
+      "icon": "twitter"
+    },
+    {
+      "label": "Mobile",
+      "subtitle": "0999 179 8947",
+      "href": "tel:+639991798947",
+      "copy": "09991798947",
+      "icon": "phone"
+    }
+  ],
+  "gallery": [
+    "./images/AngelaLlanan1.jpg", 
+    "./images/AngelaLlanan2.jpg",
+    "./images/AngelaLlanan3.jpg",
+    "./images/AngelaLlanan4.jpg",
+    "./images/AngelaLlanan5.jpg"
+  ]
+}
